@@ -102,8 +102,8 @@ Note: Some older README/setup states mention `STACK_ADMIN_PASSWORD`. For the cur
 
 ### Prerequisites
 Before starting `install.sh`, the following requirements should be met:
-- [Raspberry Pi 5 with at least 8 GB RAM, preferably 16 GB, OS (64-bit, Debian Trixie) with internet access](https://amzn.to/4dafwWq)
-- [Raspberry Pi AI HAT+ 2, 40 TOPS, Hailo 10H accelerator](https://amzn.to/4bsgegf)
+- [Raspberry Pi 5 with at least 8 GB RAM, preferably 16 GB, OS (64-bit, Debian Trixie) with internet access]([https://amzn.to/4dafwWq](https://link.amazon/B02EhZ039))
+- [Raspberry Pi AI HAT+ 2, 40 TOPS, Hailo 10H accelerator]([https://amzn.to/4bsgegf](https://link.amazon/B077JzRWb))
 - The Raspberry Pi AI HAT+ 2 with 40 TOPS and 8 GB RAM is not strictly required yet.
   However, I am currently working on initial AI implementations, e.g. in speech recognition.
   This hardware will become necessary for that.
@@ -117,10 +117,16 @@ Optional, depending on how far you want to expand the setup:
 
 - [45 watt power supply](https://amzn.to/3PwXOTd)
 - [Raspberry Pi case](https://amzn.to/4uSu5UW)
-- [Shelly H&T Gen 3](https://amzn.to/41up2wi)
-- [Shelly Motion](https://amzn.to/4bHycuc)
-- [Shelly Door/Window](https://amzn.to/40TNPda)
-- [Shelly 1PM](https://amzn.to/4bHycuc)
+- [Shelly H&T Gen 3](https://link.amazon/B08yPfT5v)
+- [Shelly BLU H&T ZB](https://link.amazon/B0bmKwiVp)
+- [Shelly BLU Motion](https://link.amazon/B07z8wUpK)
+- [Shelly BLU Door/Window](https://link.amazon/B0637YJ1B)
+- [Shelly Plus 1PM](https://link.amazon/B00aIIX9L)
+- [Shelly PM Mini Gen 3](https://link.amazon/B05RmopbC)
+- [Shelly Plus i4 DC](https://link.amazon/B0h4qK7aR)
+- [Shelly BLU TRV](https://link.amazon/B04Dji5f5)
+- [Shelly BLU Gateway Gen 3](https://link.amazon/B06USQ2eb)
+- [Shelly Camera](https://link.amazon/B0a7YQ992)
 
 ### Start installation
 ```bash
